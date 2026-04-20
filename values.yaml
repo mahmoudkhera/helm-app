@@ -1,0 +1,21 @@
+
+
+appName: helm-app
+
+port: 3030
+
+namespaces: defalult
+
+configmap:
+  name: helm-app-configmap-v1
+  data:
+    HOST: '0.0.0.0'
+    PORT: '80'
+  
+image:
+  name: mahmoudkhera/front
+
+  tag: latest
+
+ingress:
+  host: myapp.192.168.49.2.nip.io
